@@ -21,6 +21,8 @@ qt_add_qml_module(appCalculator_Qt
     URI Calculator_Qt
     QML_FILES
         Main.qml
+        SOURCES simple.h simple.cpp
+        QML_FILES Boutton.qml
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
